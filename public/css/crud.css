@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: ubuntu;
+}
+
+.main {
+  width: 800px;
+  margin: 0 auto;
+}
+
+nav {
+  width: 100%;
+  border-bottom: 1px solid #0000001e;
+}
+
+.nav {
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.links ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+.links ul li a {
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  color: #000;
+  background-color: grey;
+  transition: all 0.3s ease;
+}
+
+.links ul li a:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.section {
+  position: relative;
+  height: calc(100vh - 80px);
+  /* background-color: red; */
+  overflow: hidden;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.body {
+  position: relative;
+  height: 100%;
+  padding: 10px 0;
+  /* background: red; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.item {
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.item .content {
+  width: 100%;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  /* gap: 5px; */
+}
+
+.item .avatar {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  border-radius: 50%;
+  background-color: #000;
+  border: 2px solid #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.footer {
+  width: 100%;
+  height: fit-content;
+  max-height: 550px;
+  /* background-color: red; */
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+}
+
+.footer textarea {
+  position: relative;
+  width: 770px;
+  /* min-height: 30px; */
+  max-height: 600px;
+  border: none;
+  outline: none;
+  /* background-color: red; */
+  font-size: 16px;
+  font-family: ubuntu;
+  padding: 10px;
+}
+
+.footer button {
+  position: relative;
+  width: 100px;
+  height: 40px;
+  border-radius: 4px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.footer button:hover {
+  background-color: #4e4545;
+  color: #eae7e7;
+}
+
+.flex {
+  display: flex;
+}
+
+.justify-end {
+  justify-content: end;
+}
+
+.text-white {
+  color: #fff;
+}
+.py-1 {
+  padding: 10px 0 10px 0;
+}
+.px-1 {
+  padding: 0 5px 0 5px;
+}
+.px-2 {
+  padding: 0 20px 0 20px;
+}
+.px-3 {
+  padding: 0 30px 0 30px;
+}
+.px-4 {
+  padding: 0 40px 0 40px;
+}
+.px-5 {
+  padding: 0 50px 0 50px;
+}
+
+.bg-red {
+  background-color: red;
+}
+.bg-primary {
+  backgrounf-color: rgba(0, 108, 215, 0.49);
+}
+
+.rounded {
+  border-radius: 4px;
+}
+.rounded-md{
+  border-radius: 10px;
+}
+.text-small {
+  font-size: 12px;
+}
