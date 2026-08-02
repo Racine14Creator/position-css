@@ -40,7 +40,8 @@ nav {
   transition: all 0.3s ease;
 }
 
-.links ul li a:hover {
+.links ul li a:hover,
+.links ul li a.active {
   background-color: #000;
   color: #fff;
 }
@@ -58,7 +59,10 @@ nav {
 
 .body {
   position: relative;
-  height: 100%;
+  height: calc(100vh - 190px);
+  overflow: hidden;
+  overflow-y: auto;
+  /* background-color: red; */
   padding: 10px 0;
   /* background: red; */
   display: flex;
@@ -101,10 +105,12 @@ nav {
 }
 
 .footer {
+  z-index: 100;
+  position: relative;
   width: 100%;
   height: fit-content;
   max-height: 550px;
-  /* background-color: red; */
+  background-color: white;
   border: 2px solid #ccc;
   border-radius: 10px;
   padding: 10px;
@@ -183,7 +189,7 @@ nav {
 .rounded {
   border-radius: 4px;
 }
-.rounded-md{
+.rounded-md {
   border-radius: 10px;
 }
 .text-small {
